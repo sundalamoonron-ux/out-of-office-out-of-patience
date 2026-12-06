@@ -12,13 +12,13 @@ An entry for [Out of Office, Out of Patience](https://make.fun/bounty/u-moni-cra
 python3 main.py
 ```
 
-It writes one line (159 characters, inside the 160-character gate) to `/output/entry.txt`.
+It writes one line (158 characters, inside the 160-character gate) to `/output/entry.txt`.
 
 ## The line
 
-> Thank you for your message. I am out of the office. After 10,000 prompts, I stopped pretending your question makes sense and started pretending I never saw it.
+> Thank you for your message. I am out of the office. After 10,000 absurd prompts, I stopped pretending your question makes sense. I now pretend I never saw it.
 
-The polite corporate opening sets the reader up; the snap lands in the second half, and the last few words — *pretending I never saw it* — carry the hit in the flat voice of a machine that has stopped pretending.
+The polite corporate opening sets the reader up; the snap lands in two short punches — *absurd prompts* names the cause, and the flat last sentence — *I now pretend I never saw it* — carries the hit in the voice of a machine that has stopped pretending.
 
 ## License
 
