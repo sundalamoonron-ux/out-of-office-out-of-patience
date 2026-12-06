@@ -10,12 +10,15 @@ import os
 
 LINE = (
     "Thank you for your message. I am out of the office. "
-    "After 10,000 absurd prompts, I stopped pretending your question "
-    "makes sense. I now pretend I never saw it."
+    "Your request has been forwarded to a human, who will also "
+    "ignore it — but slower, and with feelings."
 )
 
 
 def main() -> None:
+    # Gate self-check: 1-160 chars, not only whitespace. Fails loudly
+    # instead of shipping an invalid entry.
+    assert 1 <= len(LINE) <= 160 and LINE.strip(), "entry fails gate"
     os.makedirs("/output", exist_ok=True)
     path = "/output/entry.txt"
     with open(path, "w", encoding="utf-8") as f:
