@@ -10,8 +10,8 @@ import os
 
 LINE = (
     "Thank you for your message. I am out of the office. "
-    "After 10,000 prompts, I stopped pretending your question "
-    "makes sense and started pretending I never saw it."
+    "After 10,000 absurd prompts, I stopped pretending your question "
+    "makes sense. I now pretend I never saw it."
 )
 
 
